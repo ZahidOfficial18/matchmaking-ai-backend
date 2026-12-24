@@ -1,0 +1,7 @@
+[
+  { "id": "u1", "name": "Aarav", "age": 26, "height_cm": 178, "city": "Bhubaneswar", "interests": ["hiking", "coffee"], "style": "casual" },
+  { "id": "u2", "name": "Meera", "age": 25, "height_cm": 165, "city": "Bhubaneswar", "interests": ["indie music", "books"], "style": "minimalist" },
+  { "id": "u3", "name": "Rohan", "age": 28, "height_cm": 183, "city": "Cuttack", "interests": ["hiking", "photography"], "style": "streetwear" },
+  { "id": "u4", "name": "Ananya", "age": 24, "height_cm": 168, "city": "Bhubaneswar", "interests": ["cooking", "travel"], "style": "boho" },
+  { "id": "u5", "name": "Kabir", "age": 27, "height_cm": 175, "city": "Puri", "interests": ["coffee", "running"], "style": "sporty" }
+]
