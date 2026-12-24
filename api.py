@@ -22,7 +22,7 @@ def ask(req: AskRequest, x_api_key: str | None = Header(default=None)):
         raise HTTPException(status_code=500, detail="GEMINI_API_KEY missing")
 
     res = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.5-flash-lite",
         contents=req.prompt,
     )
     return {"reply": res.text}
